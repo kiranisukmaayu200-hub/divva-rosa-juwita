@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday ❤️</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LOADING SCREEN -->
+<div id="loading">
+  <div class="loader-inner">
+    <div class="loader-ring"></div>
+    <div class="loader-ring ring2"></div>
+    <div class="loader-rose">🌹</div>
+    <p class="loader-text">Menyiapkan sesuatu untukmu...</p>
+  </div>
+</div>
+
+<!-- AUDIO -->
+<audio id="music" loop>
+  <source src="musik.mp3" type="audio/mpeg">
+</audio>
+
+<!-- MUSIC BUTTON -->
+<div class="music-btn" id="musicBtn" title="Play/Pause musik">
+  <span class="music-icon">♪</span>
+</div>
+
+<!-- PAGE INDICATOR -->
+<div class="page-dots" id="pageDots"></div>
+
+<!-- NAVIGATION ARROWS -->
+<button class="nav-arrow nav-prev" id="navPrev" aria-label="Halaman sebelumnya">‹</button>
+<button class="nav-arrow nav-next" id="navNext" aria-label="Halaman berikutnya">›</button>
+
+<!-- ==================== PAGE 1: HERO ==================== -->
+<section class="page active" id="page1">
+  <div class="page1-bg">
+    <div class="bg-photo" style="background-image:url('images/bg.jpg')"></div>
+    <div class="bg-overlay"></div>
+    <div class="petals-container" id="petals"></div>
+  </div>
+  <div class="page1-content">
+    <div class="page1-label">Untuk yang Terspesial</div>
+    <h1 class="page1-title">Happy<br><em>Birthday</em></h1>
+    <div class="page1-divider">
+      <span class="divider-line"></span>
+      <span class="divider-icon">✦</span>
+      <span class="divider-line"></span>
+    </div>
+    <h2 class="page1-name" id="nama">DIVVA ROSA JUWITA</h2>
+    <p class="page1-sub">28 Juni · Hari Paling Indah</p>
+    <button class="btn-primary" id="start">
+      Buka Surprisemu <span>→</span>
+    </button>
+  </div>
+  <div class="scroll-hint">Geser untuk melanjutkan ↓</div>
+</section>
+
+<!-- ==================== PAGE 2: GALLERY ==================== -->
+<section class="page" id="page2">
+  <div class="page2-inner">
+    <div class="section-eyebrow">Album Kenangan</div>
+    <h2 class="section-title">Momen Berharga <em>Kita</em> 📸</h2>
+    <p class="section-sub">Klik foto untuk melihat lebih dekat ✨</p>
+
+    <div class="polaroid-grid">
+
+      <div class="polaroid" data-caption="✨ Kenangan Indah">
+        <div class="polaroid-photo"><img src="foto1.jpg" alt="Kenangan 1" loading="lazy"></div>
+        <div class="polaroid-label">✨ Kenangan Indah</div>
+      </div>
+
+      <div class="polaroid" data-caption="💕 Bersama">
+        <div class="polaroid-photo"><img src="foto2.jpeg" alt="Kenangan 2" loading="lazy"></div>
+        <div class="polaroid-label">💕 Bersama</div>
+      </div>
+
+      <div class="polaroid" data-caption="🌸 Cantik">
+        <div class="polaroid-photo"><img src="foto3.jpg" alt="Kenangan 3" loading="lazy"></div>
+        <div class="polaroid-label">🌸 Cantik</div>
+      </div>
+
+      <div class="polaroid" data-caption="🌟 Spesial">
+        <div class="polaroid-photo"><img src="foto4.jpg" alt="Kenangan 4" loading="lazy"></div>
+        <div class="polaroid-label">🌟 Spesial</div>
+      </div>
+
+      <div class="polaroid" data-caption="💖 Sayang">
+        <div class="polaroid-photo"><img src="foto5.jpg" alt="Kenangan 5" loading="lazy"></div>
+        <div class="polaroid-label">💖 Sayang</div>
+      </div>
+
+      <div class="polaroid" data-caption="🌹 Indah">
+        <div class="polaroid-photo"><img src="foto6.jpg" alt="Kenangan 6" loading="lazy"></div>
+        <div class="polaroid-label">🌹 Indah</div>
+      </div>
+
+      <div class="polaroid" data-caption="✨ Manis">
+        <div class="polaroid-photo"><img src="foto7.jpg" alt="Kenangan 7" loading="lazy"></div>
+        <div class="polaroid-label">✨ Manis</div>
+      </div>
+
+      <div class="polaroid" data-caption="💗 Selalu">
+        <div class="polaroid-photo"><img src="foto8.jpg" alt="Kenangan 8" loading="lazy"></div>
+        <div class="polaroid-label">💗 Selalu</div>
+      </div>
+
+      <div class="polaroid" data-caption="🌸 Selamanya">
+        <div class="polaroid-photo"><img src="foto9.jpg" alt="Kenangan 9" loading="lazy"></div>
+        <div class="polaroid-label">🌸 Selamanya</div>
+      </div>
+
+      <div class="polaroid" data-caption="🎀 Momen Kita">
+        <div class="polaroid-photo"><img src="foto10.jpg" alt="Kenangan 10" loading="lazy"></div>
+        <div class="polaroid-label">🎀 Momen Kita</div>
+      </div>
+
+      <div class="polaroid" data-caption="💫 Luar Biasa">
+        <div class="polaroid-photo"><img src="foto11.jpg" alt="Kenangan 11" loading="lazy"></div>
+        <div class="polaroid-label">💫 Luar Biasa</div>
+      </div>
+
+      <div class="polaroid" data-caption="🌷 Mekar">
+        <div class="polaroid-photo"><img src="foto12.jpg" alt="Kenangan 12" loading="lazy"></div>
+        <div class="polaroid-label">🌷 Mekar</div>
+      </div>
+
+      <div class="polaroid" data-caption="🥰 Bahagia">
+        <div class="polaroid-photo"><img src="foto13.jpg" alt="Kenangan 13" loading="lazy"></div>
+        <div class="polaroid-label">🥰 Bahagia</div>
+      </div>
+
+      <div class="polaroid" data-caption="🌙 Malam Indah">
+        <div class="polaroid-photo"><img src="foto14.jpg" alt="Kenangan 14" loading="lazy"></div>
+        <div class="polaroid-label">🌙 Malam Indah</div>
+      </div>
+
+      <div class="polaroid" data-caption="☀️ Cerah">
+        <div class="polaroid-photo"><img src="foto15.jpg" alt="Kenangan 15" loading="lazy"></div>
+        <div class="polaroid-label">☀️ Cerah</div>
+      </div>
+
+      <div class="polaroid" data-caption="🎶 Melodi">
+        <div class="polaroid-photo"><img src="foto16.jpg" alt="Kenangan 16" loading="lazy"></div>
+        <div class="polaroid-label">🎶 Melodi</div>
+      </div>
+
+      <div class="polaroid" data-caption="💌 Surat Cinta">
+        <div class="polaroid-photo"><img src="foto17.jpg" alt="Kenangan 17" loading="lazy"></div>
+        <div class="polaroid-label">💌 Surat Cinta</div>
+      </div>
+
+      <div class="polaroid" data-caption="🌈 Warna Warni">
+        <div class="polaroid-photo"><img src="foto18.jpg" alt="Kenangan 18" loading="lazy"></div>
+        <div class="polaroid-label">🌈 Warna Warni</div>
+      </div>
+
+      <div class="polaroid" data-caption="🍃 Damai">
+        <div class="polaroid-photo"><img src="foto19.jpg" alt="Kenangan 19" loading="lazy"></div>
+        <div class="polaroid-label">🍃 Damai</div>
+      </div>
+
+      <div class="polaroid" data-caption="🕊️ Tenang">
+        <div class="polaroid-photo"><img src="foto20.jpg" alt="Kenangan 20" loading="lazy"></div>
+        <div class="polaroid-label">🕊️ Tenang</div>
+      </div>
+
+      <div class="polaroid" data-caption="🎠 Seru">
+        <div class="polaroid-photo"><img src="foto21.jpg" alt="Kenangan 21" loading="lazy"></div>
+        <div class="polaroid-label">🎠 Seru</div>
+      </div>
+
+      <div class="polaroid" data-caption="🌻 Hangat">
+        <div class="polaroid-photo"><img src="foto22.jpg" alt="Kenangan 22" loading="lazy"></div>
+        <div class="polaroid-label">🌻 Hangat</div>
+      </div>
+
+      <div class="polaroid" data-caption="🫶 Penuh Cinta">
+        <div class="polaroid-photo"><img src="foto23.jpg" alt="Kenangan 23" loading="lazy"></div>
+        <div class="polaroid-label">🫶 Penuh Cinta</div>
+      </div>
+
+      <div class="polaroid" data-caption="🎊 Perayaan">
+        <div class="polaroid-photo"><img src="foto24.jpg" alt="Kenangan 24" loading="lazy"></div>
+        <div class="polaroid-label">🎊 Perayaan</div>
+      </div>
+
+      <div class="polaroid" data-caption="🌟 Bintang">
+        <div class="polaroid-photo"><img src="foto25.jpg" alt="Kenangan 25" loading="lazy"></div>
+        <div class="polaroid-label">🌟 Bintang</div>
+      </div>
+
+      <div class="polaroid" data-caption="💎 Berharga">
+        <div class="polaroid-photo"><img src="foto26.jpg" alt="Kenangan 26" loading="lazy"></div>
+        <div class="polaroid-label">💎 Berharga</div>
+      </div>
+
+      <div class="polaroid" data-caption="🌺 Merekah">
+        <div class="polaroid-photo"><img src="foto27.jpg" alt="Kenangan 27" loading="lazy"></div>
+        <div class="polaroid-label">🌺 Merekah</div>
+      </div>
+
+      <div class="polaroid" data-caption="🦋 Bebas">
+        <div class="polaroid-photo"><img src="foto28.jpg" alt="Kenangan 28" loading="lazy"></div>
+        <div class="polaroid-label">🦋 Bebas</div>
+      </div>
+
+      <div class="polaroid" data-caption="🍀 Beruntung">
+        <div class="polaroid-photo"><img src="foto29.jpg" alt="Kenangan 29" loading="lazy"></div>
+        <div class="polaroid-label">🍀 Beruntung</div>
+      </div>
+
+      <div class="polaroid" data-caption="❤️ Untuk Selamanya">
+        <div class="polaroid-photo"><img src="foto30.jpg" alt="Kenangan 30" loading="lazy"></div>
+        <div class="polaroid-label">❤️ Untuk Selamanya</div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Popup Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-card">
+      <div class="lightbox-photo-wrap">
+        <img id="lightboxImg" src="" alt="">
+      </div>
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+      <button class="lightbox-prev" id="lightboxPrev">‹</button>
+      <button class="lightbox-next" id="lightboxNext">›</button>
+      <button class="lightbox-close" id="lightboxClose">✕</button>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PAGE 3: LETTER ==================== -->
+<section class="page" id="page3">
+  <div class="letter-bg"></div>
+  <div class="letter-container">
+    <div class="letter-paper">
+      <div class="letter-stamp">💌</div>
+      <div class="letter-header">
+        <div class="section-eyebrow" style="color:#b5746c">Surat Dariku</div>
+        <h2 class="letter-title">Untukmu <em>divaaaaaa</em></h2>
+      </div>
+      <div class="letter-body">
+        <p class="letter-greeting">Yang kucintai,</p>
+        <p>
+          Selamat ulang tahun. Hari ini bukan sekadar tanggal di kalender —
+          ini adalah hari ketika dunia menjadi sedikit lebih indah karena kamu ada di dalamnya.
+        </p>
+        <p>
+          Semoga hari ini penuh dengan tawa, cinta, dan semua hal kecil yang membuatmu bahagia.
+          Semoga sehat selalu, panjang umur, dikelilingi orang-orang yang menyayangimu,
+          dan semua doa terbaikmu segera terkabul.
+        </p>
+        <p>
+          Terima kasih sudah hadir dalam hidupku dan menjadi bagian dari cerita yang paling indah.
+          Kamu berharga, kamu dicintai, dan kamu luar biasa.
+        </p>
+        <p class="letter-closing">Dengan sepenuh hati,<br><em>someone who will always be there for you from❤️</em></p>
+      </div>
+      <div class="letter-wax">✦</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PAGE 4: CALENDAR + COUNTDOWN ==================== -->
+<section class="page" id="page4">
+  <div class="cal-bg"></div>
+  <div class="cal-content">
+    <div class="section-eyebrow" style="color:#9b5de5">Hari Istimewa</div>
+    <h2 class="section-title" style="color:#fff">Tanggal <em>Spesialmu</em> 📅</h2>
+
+    <div class="cal-card-row">
+      <!-- Calendar Card -->
+      <div class="cal-card">
+        <div class="cal-month">Juni</div>
+        <div class="cal-day">28</div>
+        <div class="cal-year">2025</div>
+        <div class="cal-badge">🎂 Ulang Tahunmu</div>
+      </div>
+
+      <!-- Countdown Card -->
+      <div class="cal-card countdown-card">
+        <div class="cal-label">Hitung mundur ke ulang tahun berikutnya</div>
+        <div class="countdown-grid" id="timer">
+          <div class="countdown-unit"><span class="count-num" id="cDay">00</span><span class="count-label">Hari</span></div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-unit"><span class="count-num" id="cHour">00</span><span class="count-label">Jam</span></div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-unit"><span class="count-num" id="cMin">00</span><span class="count-label">Menit</span></div>
+          <div class="countdown-sep">:</div>
+          <div class="countdown-unit"><span class="count-num" id="cSec">00</span><span class="count-label">Detik</span></div>
+        </div>
+        <div class="cal-label" style="margin-top:12px">Menuju 28 Juni 2026 🎉</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PAGE 5: SURPRISE ==================== -->
+<section class="page" id="page5">
+  <div class="surprise-bg">
+    <div class="surprise-orb orb1"></div>
+    <div class="surprise-orb orb2"></div>
+    <div class="surprise-orb orb3"></div>
+  </div>
+  <div class="surprise-content">
+    <div class="surprise-icon">🎉</div>
+    <div class="section-eyebrow" style="color:#ffd6e8">Pesan Terakhir</div>
+    <h2 class="surprise-title">Selamat Ulang Tahun,<br><em>divaaaaaa</em></h2>
+    <p class="surprise-text">
+      Sampai di halaman terakhir. Terima kasih sudah menjadi sahabat yang selalu ada selama ini. Semoga di umur yang baru kamu selalu sehat, bahagia, dan semua rencana yang sedang kamu usahakan berjalan dengan baik. Selamat ulang tahun, semoga tahun ini membawa banyak hal baik untukmu. ❤️
+    </p>
+    <button class="btn-love" id="love">
+      <span class="love-heart">❤️</span>
+      <span>A Special Day for You from</span>
+    </button>
+    <div class="surprise-footer">
+      <p>Dibuat dengan ❤️ khusus untukmu · 28 Juni</p>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
